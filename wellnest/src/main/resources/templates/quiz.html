@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Quiz - WellNest</title>
+</head>
+<body>
+    <h1>Health Quiz</h1>
+    <p th:text="${question}"></p>
+    <ul>
+        <li th:each="opt : ${options}" th:text="${opt}"></li>
+    </ul>
+</body>
+</html>
